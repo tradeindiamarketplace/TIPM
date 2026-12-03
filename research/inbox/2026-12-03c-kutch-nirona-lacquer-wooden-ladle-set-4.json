@@ -1,0 +1,56 @@
+{
+  "id": "RA-20261203-2",
+  "name": "Kutch (Nirona) hand-turned lacquered babool-wood kitchen ladle set of 4 (ladle, turner/spatula, mathani/blender, rolling pin), Vadha-community craft",
+  "category": "kitchen_organisation",
+  "weight": "le_1kg",
+  "supplier_cost": null,
+  "supplier_cost_note": "UNKNOWN. Seen 2026-12-03 via WebSearch snippets only (pages not opened). Two searches for an IndiaMART/TradeIndia maker or wholesale price for Kutch lacquer ladles found none. Every result was retail (Gaatha, iTokri). iTokri credits its ladles to the Khamir craft organisation (Kutch) and to artisans in Nirona and Jura villages (https://itokri.com/products/handmade-lacquered-wooden-ladle-spoon-12-in-31-2024-1031-1-31), so Khamir or a Nirona Vadha artisan is the place to ask for a quote. Retail per piece works out to roughly Rs 216-310 (Gaatha set prices divided by piece count; my own arithmetic, not a listed price). The pass threshold is about Rs 270 for the whole set of 4 at Rs 999 (about 27%), which is roughly Rs 67 per piece. That is well below the per-piece retail, so a pass is UNLIKELY unless a direct artisan quote is very low. Get a written INR quote for the exact 4-piece set, with a GST invoice, single-set drop-ship and supplier photo permission.",
+  "price": 999,
+  "retail_observed": "UNVALIDATED on marketplaces. Specialist retail seen 2026-12-03 via WebSearch snippets (pages not opened): Gaatha 'Rasoi' Kutch lacquer ladles set of four Rs 1,250, availability 2 (https://shop.gaatha.com/handmade-wooden-kutch-lacquer-ladle); another Gaatha set of four Rs 950 (https://shop.gaatha.com/wooden-kutch-lacquer-ladle); Gaatha set of three Rs 924 (https://shop.gaatha.com/buy-kutch-lacquer-ladles-31); Gaatha set of two Rs 432, out of stock (https://shop.gaatha.com/buy-kutch-lacquer-ladles-40); iTokri single 12 in lacquered ladle Rs 590, only 1 piece available (https://itokri.com/products/handmade-lacquered-wooden-ladle-spoon-12-in-31-2024-1031-1-31); iTokri small ladle Rs 250 (inferred from a 25000 paise price field; https://www.itokri.com/products/2023-1509-1-67-handmade-lacquered-wooden-ladle-spoon-small). Three searches aimed at Flipkart, Amazon.in and Meesho returned no Kutch lacquer ladle listing, so there is no marketplace price proof.",
+  "gst_pct": 5,
+  "electrical": false,
+  "documents": [],
+  "supplier_state": "Gujarat",
+  "demand_signals": [
+    {
+      "source": "Gaatha Kutch lacquer ladle range (Rasoi)",
+      "url": "https://shop.gaatha.com/handmade-wooden-kutch-lacquer-ladle",
+      "seen_on": "2026-12-03",
+      "summary": "Gaatha lists many Kutch lacquer ladle sets (2, 3 and 4 pieces) at Rs 432-1,250, and some are low stock or out of stock. This shows the price band and specialist presence only, with no sales volume."
+    },
+    {
+      "source": "iTokri lacquered ladles and spatulas",
+      "url": "https://itokri.com/products/handmade-lacquered-wooden-spatula-13-in-23-2024-1031-1-23",
+      "seen_on": "2026-12-03",
+      "summary": "iTokri carries several lacquered ladle and spatula designs (12-13 in) with 2024-dated listing codes, and some show 'Only 1 Piece Available'. This is a specialist presence signal, not a demand measure."
+    },
+    {
+      "source": "Marketplace search check (Flipkart, Amazon.in, Meesho)",
+      "url": "https://shop.gaatha.com/buy-kutch-lacquer-ladles-40",
+      "seen_on": "2026-12-03",
+      "summary": "Three searches naming Flipkart, Amazon.in and Meesho returned only Gaatha and iTokri pages, so marketplace competition looks thin. This is an absence of evidence, not proof, and gives no marketplace price."
+    }
+  ],
+  "risks": [
+    "Supplier cost unknown and the pass is unlikely: the specialist retail is about Rs 216-310 per piece, while a pass at Rs 999 needs about Rs 67 per piece from the supplier",
+    "Price pressure from specialists: Gaatha sells a set of four at Rs 950 and a set of three at Rs 924, so Rs 999 has no room to go up",
+    "Food-contact claim: lac colours sit on a utensil used near heat and food. Do not claim 'food safe' or 'non-toxic' without a supplier test report (require_evidence_for_claims). Say the lacquer is on the handle only if the supplier confirms that",
+    "Loose functional overlap with PC-003 (silicone spatula/cooking tool set, research/candidates.py) and the explored mango wood salad bowl (wooden kitchen item). This is a different material and craft, but the reviewer should confirm it is not a repeat",
+    "Generic neem or sheesham wooden spatula sets are common on marketplaces. Buyers may compare with those even though no lacquer set was found there (not checked within this run's search budget)",
+    "Gujarat supplier, so website-only under docs/05",
+    "Handmade turning and lacquer bands vary; add a handmade-variation note. Confirm care instructions: lacquer can fade with dishwasher or long soaking, which risks 'colour came off' returns",
+    "Weight not stated: four 33-41 cm babool pieces are assumed under 1 kg packed; needs a weighed sample",
+    "GST is an estimate: wooden kitchenware (HSN 4419) set at 5% on the assumption of the Sept 2025 rate cut. The CA must confirm",
+    "All prices are from search snippets, not opened pages; re-check live"
+  ],
+  "sources": [
+    "https://shop.gaatha.com/handmade-wooden-kutch-lacquer-ladle",
+    "https://shop.gaatha.com/wooden-kutch-lacquer-ladle",
+    "https://shop.gaatha.com/buy-kutch-lacquer-ladles-31",
+    "https://shop.gaatha.com/buy-kutch-lacquer-ladles-40",
+    "https://itokri.com/products/handmade-lacquered-wooden-ladle-spoon-12-in-31-2024-1031-1-31",
+    "https://www.itokri.com/products/2023-1509-1-67-handmade-lacquered-wooden-ladle-spoon-small",
+    "https://itokri.com/products/handmade-lacquered-wooden-spatula-13-in-23-2024-1031-1-23"
+  ],
+  "stage": "NEW"
+}

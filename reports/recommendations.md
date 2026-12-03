@@ -81,3 +81,4 @@ Ranked by expected profit per order (base scenario). Minimum 30% margin and Rs 6
 | REJECTED | Kansa (bell metal / bronze) quarter / nasta plate, 8 in, single, hand-beaten (Odisha-made) | - | Rs 1999 | - | - | - | - | no supplier cost yet · retail price unvalidated |
 | REJECTED | Kashmiri namda hand-felted wool rug with aari embroidery, 2 x 3 ft | - | Rs 1199 | - | - | - | - | no supplier cost yet · retail price unvalidated |
 | REJECTED | Odisha dhokra (lost-wax cast brass) tribal candle stand, leaf or net-tortoise design, approx. 6.7 in, single, handmade (Dhenkanal/Bhubaneswar) | - | Rs 1199 | - | - | - | - | no supplier cost yet · retail price unvalidated |
+| REJECTED | Kutch (Nirona) hand-turned lacquered babool-wood kitchen ladle set of 4 (ladle, turner/spatula, mathani/blender, rolling pin), Vadha-community craft | - | Rs 999 | - | - | - | - | no supplier cost yet · retail price unvalidated |

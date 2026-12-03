@@ -4643,6 +4643,31 @@
       ],
       "review": null,
       "ca": null
+    },
+    {
+      "id": "RA-20261203-2",
+      "name": "Kutch (Nirona) hand-turned lacquered babool-wood kitchen ladle set of 4 (ladle, turner/spatula, mathani/blender, rolling pin), Vadha-community craft",
+      "category": "kitchen_organisation",
+      "price": 999.0,
+      "supplier_cost": null,
+      "stage": "REJECTED",
+      "reason": "no supplier cost yet",
+      "best_channel": null,
+      "best": null,
+      "channels": {},
+      "passing_channels": [],
+      "retail_validated": false,
+      "sources": [
+        "https://shop.gaatha.com/handmade-wooden-kutch-lacquer-ladle",
+        "https://shop.gaatha.com/wooden-kutch-lacquer-ladle",
+        "https://shop.gaatha.com/buy-kutch-lacquer-ladles-31",
+        "https://shop.gaatha.com/buy-kutch-lacquer-ladles-40",
+        "https://itokri.com/products/handmade-lacquered-wooden-ladle-spoon-12-in-31-2024-1031-1-31",
+        "https://www.itokri.com/products/2023-1509-1-67-handmade-lacquered-wooden-ladle-spoon-small",
+        "https://itokri.com/products/handmade-lacquered-wooden-spatula-13-in-23-2024-1031-1-23"
+      ],
+      "review": null,
+      "ca": null
     }
   ]
 }
