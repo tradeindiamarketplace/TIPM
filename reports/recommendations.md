@@ -80,3 +80,4 @@ Ranked by expected profit per order (base scenario). Minimum 30% margin and Rs 6
 | REJECTED | Handcarved Odisha buffalo-horn bird showpiece on wooden base, approx. 6-9 in (Paralakhemundi/Cuttack horn craft), tabletop decor | - | Rs 1299 | - | - | - | - | no supplier cost yet · retail price unvalidated |
 | REJECTED | Kansa (bell metal / bronze) quarter / nasta plate, 8 in, single, hand-beaten (Odisha-made) | - | Rs 1999 | - | - | - | - | no supplier cost yet · retail price unvalidated |
 | REJECTED | Kashmiri namda hand-felted wool rug with aari embroidery, 2 x 3 ft | - | Rs 1199 | - | - | - | - | no supplier cost yet · retail price unvalidated |
+| REJECTED | Odisha dhokra (lost-wax cast brass) tribal candle stand, leaf or net-tortoise design, approx. 6.7 in, single, handmade (Dhenkanal/Bhubaneswar) | - | Rs 1199 | - | - | - | - | no supplier cost yet · retail price unvalidated |

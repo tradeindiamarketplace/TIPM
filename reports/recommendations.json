@@ -4608,6 +4608,35 @@
       ],
       "review": null,
       "ca": null
+    },
+    {
+      "id": "RA-20261203-1",
+      "name": "Odisha dhokra (lost-wax cast brass) tribal candle stand, leaf or net-tortoise design, approx. 6.7 in, single, handmade (Dhenkanal/Bhubaneswar)",
+      "category": "home_decor",
+      "price": 1199.0,
+      "supplier_cost": null,
+      "stage": "REJECTED",
+      "reason": "no supplier cost yet",
+      "best_channel": null,
+      "best": null,
+      "channels": {},
+      "passing_channels": [],
+      "retail_validated": false,
+      "sources": [
+        "https://www.globallinker.com/products/handmade-dhokra-leaf-candle-stand-8360042",
+        "https://www.globallinker.com/products/dhokra-peacock-design-candle-stand-8359846",
+        "https://www.globallinker.com/products/dhokra-net-tortoise-candle-stand-8359950",
+        "https://m.indiamart.com/thoomri-com/decoration-pieces.html",
+        "https://goswadeshi.in/products/dhokra-brass-handcrafted-lotus-leaf-candle-stand",
+        "https://goswadeshi.in/products/handcrafted-dhokra-brass-lady-candle-stand",
+        "https://www.natriel.com/products/dhokra-art-candle-holder",
+        "https://www.indiahandmade.com/catalog/product/view/id/28139",
+        "https://itokri.com/products/2024-930-1-3-turtle-tribal-odisha-dokra-art-candle-stand",
+        "https://itokri.com/products/tortoise-tribal-odisha-dokra-handmade-candle-stand-09-2025-1198-1-9",
+        "https://www.flipkart.com/caprigo-iron-tealight-holder/p/itmcac5c77d7202a"
+      ],
+      "review": null,
+      "ca": null
     }
   ]
 }
